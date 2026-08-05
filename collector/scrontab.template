@@ -1,0 +1,46 @@
+# ── rivanna_monitor collector ────────────────────────────────────────────────
+# Install with:  scrontab -e     (paste this block, keep any existing entries)
+#
+# scrontab submits this as a normal batch job on the interval below. A run takes
+# ~10-20 s on one core, 144 times a day.
+#
+# It runs on `bii`, which is NOT free: measured 2026-08-02, `bii` and `standard`
+# both carry no TRESBillingWeights, which means Slurm's default of 1 billing
+# unit per allocated CPU, and the `bii` QoS has UsageFactor=1. Real accounting
+# records on both show billing=N,cpu=N. So the two partitions cost the same,
+# about 1.8 SU/month for this job.
+#
+# `bii` is used anyway for scheduling latency, not price: it is an institute
+# partition and usually less contended, so a ten-minute cron is less likely to
+# start late. Access is by Unix group `bii`, not by account. If you are not in
+# that group, switch to `standard` and nothing else changes.
+#
+# The genuinely free partition is `gpu-mig` (CPU=0,Mem=0,GRES/gpu=0). Do not
+# use it. Parking a CPU-only monitoring job on GPU hardware to save 1.8 SU is
+# not a trade worth making.
+#
+# `./run.sh --selftest` prints the live rate for every public partition, from
+# both TRESBillingWeights and the QoS UsageFactor. Reading only the weights
+# reports the opposite of the truth here, which is how this comment came to be
+# wrong the first time.
+#
+# If the cluster is saturated the job may start late: the page shows snapshot
+# age, so a late publish is visible, not silent.
+#
+# Prerequisites, all checked by:  cd ~/.rivanna_monitor/collector && ./run.sh --selftest
+#   1. SNAP_SALT is set in config.env.
+#   2. the compute nodes can ssh to the publishing host with a key.
+#   3. what the partition below actually bills.
+#
+# Keep SNAP_INTERVAL_SEC in config.env in step with the */10 below: the page
+# reads it to say when the next update is due.
+#
+#SCRON --account=YOUR_ALLOCATION
+#SCRON --partition=bii
+#SCRON --time=00:05:00
+#SCRON --cpus-per-task=1
+#SCRON --mem=2G
+#SCRON --job-name=slurmsnap
+#SCRON --open-mode=append
+#SCRON --output=/home/YOUR_ID/.rivanna_monitor/logs/slurmsnap.log
+*/10 * * * * /home/YOUR_ID/.rivanna_monitor/collector/run.sh

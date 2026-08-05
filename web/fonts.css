@@ -1,0 +1,66 @@
+/* IBM Plex, self-hosted.
+ *
+ * These used to come from fonts.googleapis.com, which handed every visitor's IP
+ * to Google from a page hosted on a University web space. Nothing about a GPU
+ * dashboard needs a third party to know who is reading it.
+ *
+ * Licence: IBM Plex is SIL Open Font License 1.1, which permits redistribution
+ * and self-hosting. See fonts/LICENSE.txt.
+ *
+ * Files are the Google `latin` subsets, subset again with fontTools to the 183
+ * codepoints this page can actually emit (printable ASCII, the separators and
+ * arrows the UI uses, and accented latin in case a label carries one). 83 KB of
+ * originals becomes 63 KB. `scripts/build.py` rewrites the url() references
+ * below into base64 data URIs, so the published page is still one file with no
+ * external requests; served straight from web/ during development they resolve
+ * as normal relative paths.
+ *
+ * font-display: swap everywhere. The page is a status board read at a glance,
+ * and text that is briefly in a fallback face beats text that is briefly
+ * invisible.
+ */
+
+/* Sans is a variable font covering the whole 400-600 range in one file, which
+ * is why there is no separate 500 or 600. */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(./fonts/plex-sans-var.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./fonts/plex-sans-cond-600.woff2) format('woff2');
+}
+
+/* Mono ships as three statics rather than one variable file: the three
+ * together are 21 KB, and the variable equivalent is larger than that. */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./fonts/plex-mono-400.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./fonts/plex-mono-500.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./fonts/plex-mono-600.woff2) format('woff2');
+}

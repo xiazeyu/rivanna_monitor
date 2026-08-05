@@ -1,0 +1,16 @@
+# Build output: dist/rivanna.html is generated from web/ by scripts/build.py.
+dist/
+
+# Everything that identifies THIS deployment rather than the project:
+# cluster login, computing id, web space, and the salt that keys node aliases.
+deploy/
+collector/config.env
+
+state/
+logs/
+*.log
+.DS_Store
+
+# Python bytecode from running the collector locally.
+__pycache__/
+*.pyc

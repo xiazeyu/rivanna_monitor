@@ -1,0 +1,6952 @@
+{
+  "schema": 4,
+  "generated_at": 1785656831,
+  "cluster": "rivanna",
+  "interval_s": 600,
+  "collector": {
+    "slurm": "slurm 24.05.4 (demo)",
+    "duration_s": 0.01
+  },
+  "headroom": {
+    "cpu_per_gpu": 1,
+    "mem_gb_per_gpu": 8
+  },
+  "default_partitions": [
+    "standard",
+    "parallel",
+    "gpu",
+    "gpu-mig",
+    "interactive"
+  ],
+  "partitions": [
+    {
+      "name": "gpu",
+      "state": "UP",
+      "max_time": "3-00:00:00",
+      "max_time_s": 259200,
+      "total_nodes": 41,
+      "restricted": false
+    },
+    {
+      "name": "bii-gpu",
+      "state": "UP",
+      "max_time": "3-00:00:00",
+      "max_time_s": 259200,
+      "total_nodes": 16,
+      "restricted": true
+    },
+    {
+      "name": "bii",
+      "state": "UP",
+      "max_time": "7-00:00:00",
+      "max_time_s": 604800,
+      "total_nodes": 40,
+      "restricted": true
+    },
+    {
+      "name": "interactive",
+      "state": "UP",
+      "max_time": "12:00:00",
+      "max_time_s": 43200,
+      "total_nodes": 6,
+      "restricted": false
+    },
+    {
+      "name": "gpu-mig",
+      "state": "UP",
+      "max_time": "3-00:00:00",
+      "max_time_s": 259200,
+      "total_nodes": 2,
+      "restricted": false
+    },
+    {
+      "name": "standard",
+      "state": "UP",
+      "max_time": "7-00:00:00",
+      "max_time_s": 604800,
+      "total_nodes": 522,
+      "restricted": false
+    },
+    {
+      "name": "parallel",
+      "state": "UP",
+      "max_time": "3-00:00:00",
+      "max_time_s": 259200,
+      "total_nodes": 200,
+      "restricted": false
+    }
+  ],
+  "types": [
+    {
+      "type": "a6000",
+      "gres": "a6000",
+      "variant": null,
+      "mig": false,
+      "su": 14.273,
+      "total": 104,
+      "used": 60,
+      "free": 43,
+      "grantable": 43,
+      "nodes": 13,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785678439,
+        7
+      ],
+      "queued_gpus": 11,
+      "queued_jobs": 4,
+      "queued_start": 1785673904,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "a100",
+      "gres": "a100",
+      "variant": null,
+      "mig": false,
+      "su": 46.381,
+      "total": 80,
+      "used": 42,
+      "free": 38,
+      "grantable": 38,
+      "nodes": 10,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785661233,
+        4
+      ],
+      "queued_gpus": 9,
+      "queued_jobs": 2,
+      "queued_start": 1785741254,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "a40",
+      "gres": "a40",
+      "variant": null,
+      "mig": false,
+      "su": 18.669,
+      "total": 64,
+      "used": 33,
+      "free": 31,
+      "grantable": 31,
+      "nodes": 8,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785671856,
+        2
+      ],
+      "queued_gpus": 4,
+      "queued_jobs": 1,
+      "queued_start": 1785696874,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "rtx_pro_6000",
+      "gres": "rtx_pro_6000",
+      "variant": null,
+      "mig": false,
+      "su": 33.43,
+      "total": 48,
+      "used": 26,
+      "free": 22,
+      "grantable": 22,
+      "nodes": 6,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785715970,
+        1
+      ],
+      "queued_gpus": 4,
+      "queued_jobs": 3,
+      "queued_start": 1785683034,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "v100",
+      "gres": "v100",
+      "variant": null,
+      "mig": false,
+      "su": 2.096,
+      "total": 48,
+      "used": 31,
+      "free": 17,
+      "grantable": 17,
+      "nodes": 12,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785676934,
+        1
+      ],
+      "queued_gpus": 8,
+      "queued_jobs": 2,
+      "queued_start": 1785811244,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "b200",
+      "gres": "b200",
+      "variant": null,
+      "mig": false,
+      "su": 76.17,
+      "total": 32,
+      "used": 17,
+      "free": 15,
+      "grantable": 15,
+      "nodes": 4,
+      "partitions": [
+        "gpu"
+      ],
+      "next": [
+        1785670179,
+        2
+      ],
+      "queued_gpus": 6,
+      "queued_jobs": 2,
+      "queued_start": 1785718921,
+      "untyped_gpus": 31
+    },
+    {
+      "type": "rtx3090",
+      "gres": "rtx3090",
+      "variant": null,
+      "mig": false,
+      "su": 11.323,
+      "total": 16,
+      "used": 7,
+      "free": 9,
+      "grantable": 9,
+      "nodes": 4,
+      "partitions": [
+        "interactive"
+      ],
+      "next": [
+        1785667658,
+        1
+      ],
+      "queued_gpus": 0,
+      "queued_jobs": 0,
+      "queued_start": null,
+      "untyped_gpus": 3
+    },
+    {
+      "type": "rtx2080",
+      "gres": "rtx2080",
+      "variant": null,
+      "mig": false,
+      "su": 7.757,
+      "total": 16,
+      "used": 7,
+      "free": 9,
+      "grantable": 9,
+      "nodes": 2,
+      "partitions": [
+        "interactive"
+      ],
+      "next": [
+        1785683528,
+        1
+      ],
+      "queued_gpus": 0,
+      "queued_jobs": 0,
+      "queued_start": null,
+      "untyped_gpus": 3
+    },
+    {
+      "type": "1g.24gb",
+      "gres": "1g.24gb",
+      "variant": null,
+      "mig": true,
+      "su": 0.0,
+      "total": 32,
+      "used": 0,
+      "free": 32,
+      "grantable": 32,
+      "nodes": 1,
+      "partitions": [
+        "gpu-mig"
+      ],
+      "next": null,
+      "queued_gpus": 0,
+      "queued_jobs": 0,
+      "queued_start": null,
+      "untyped_gpus": 0
+    },
+    {
+      "type": "1g.10gb",
+      "gres": "1g.10gb",
+      "variant": null,
+      "mig": true,
+      "su": 0.0,
+      "total": 56,
+      "used": 56,
+      "free": 0,
+      "grantable": 0,
+      "nodes": 1,
+      "partitions": [
+        "gpu-mig"
+      ],
+      "next": [
+        1785722253,
+        55
+      ],
+      "queued_gpus": 0,
+      "queued_jobs": 0,
+      "queued_start": null,
+      "untyped_gpus": 0
+    }
+  ],
+  "next_up": [
+    {
+      "type": "1g.10gb",
+      "gres": "1g.10gb",
+      "variant": null,
+      "mig": true,
+      "su": 0.0,
+      "total": 56,
+      "used": 56,
+      "free": 0,
+      "grantable": 0,
+      "nodes": 1,
+      "partitions": [
+        "gpu-mig"
+      ],
+      "next": [
+        1785722253,
+        55
+      ],
+      "queued_gpus": 0,
+      "queued_jobs": 0,
+      "queued_start": null,
+      "untyped_gpus": 0
+    }
+  ],
+  "nodes": [
+    {
+      "name": "n-dfe064",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 60,
+      "cpu_total": 128,
+      "mem_free_mb": 986207,
+      "mem_total_mb": 2097152,
+      "gpus": [
+        {
+          "type": "b200",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 76.17
+        }
+      ],
+      "releases": [
+        [
+          1785784643,
+          7
+        ]
+      ],
+      "free_at": 1785784643,
+      "free_at_n": 7
+    },
+    {
+      "name": "n-53fe9c",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 105,
+      "cpu_total": 128,
+      "mem_free_mb": 1594606,
+      "mem_total_mb": 2097152,
+      "gpus": [
+        {
+          "type": "b200",
+          "variant": null,
+          "total": 8,
+          "used": 2,
+          "free": 6,
+          "grantable": 6,
+          "blocked": null,
+          "mig": false,
+          "su": 76.17
+        }
+      ],
+      "releases": [
+        [
+          1785714008,
+          1
+        ],
+        [
+          1785747914,
+          1
+        ]
+      ],
+      "free_at": 1785714008,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-c73380",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 41,
+      "cpu_total": 128,
+      "mem_free_mb": 642669,
+      "mem_total_mb": 2097152,
+      "gpus": [
+        {
+          "type": "b200",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 76.17
+        }
+      ],
+      "releases": [
+        [
+          1785670179,
+          2
+        ],
+        [
+          1785748325,
+          3
+        ],
+        [
+          1785774284,
+          1
+        ],
+        [
+          1785823527,
+          1
+        ],
+        [
+          1785856409,
+          1
+        ]
+      ],
+      "free_at": 1785670179,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-dcfb4c",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 128,
+      "cpu_total": 128,
+      "mem_free_mb": 2097152,
+      "mem_total_mb": 2097152,
+      "gpus": [
+        {
+          "type": "b200",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 76.17
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-29d606",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 96,
+      "cpu_total": 96,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-53e74f",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 9,
+      "cpu_total": 96,
+      "mem_free_mb": 201589,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [
+        [
+          1785748654,
+          1
+        ],
+        [
+          1785872307,
+          7
+        ]
+      ],
+      "free_at": 1785748654,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-253dec",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 34,
+      "cpu_total": 96,
+      "mem_free_mb": 192778,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [
+        [
+          1785715970,
+          1
+        ],
+        [
+          1785761219,
+          7
+        ]
+      ],
+      "free_at": 1785715970,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-a6e41a",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 0,
+      "cpu_total": 96,
+      "mem_free_mb": 297876,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [
+        [
+          1785895831,
+          2
+        ],
+        [
+          1785904546,
+          6
+        ]
+      ],
+      "free_at": 1785895831,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-859011",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 96,
+      "cpu_total": 96,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-812a83",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 77,
+      "cpu_total": 96,
+      "mem_free_mb": 832315,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "rtx_pro_6000",
+          "variant": null,
+          "total": 8,
+          "used": 2,
+          "free": 6,
+          "grantable": 6,
+          "blocked": null,
+          "mig": false,
+          "su": 33.43
+        }
+      ],
+      "releases": [
+        [
+          1785789444,
+          1
+        ],
+        [
+          1785889458,
+          1
+        ]
+      ],
+      "free_at": 1785789444,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-5000cd",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "bii-gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-a8ed7c",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 11,
+      "cpu_total": 64,
+      "mem_free_mb": 59562,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785665271,
+          2
+        ],
+        [
+          1785733983,
+          2
+        ],
+        [
+          1785744478,
+          2
+        ],
+        [
+          1785759072,
+          1
+        ],
+        [
+          1785814473,
+          1
+        ]
+      ],
+      "free_at": 1785665271,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-75100f",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "bii-gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-ddeebe",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "bii-gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-dec169",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-074a8f",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-3c4f92",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-676001",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 36,
+      "cpu_total": 64,
+      "mem_free_mb": 334534,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 4,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785828063,
+          4
+        ]
+      ],
+      "free_at": 1785828063,
+      "free_at_n": 4
+    },
+    {
+      "name": "n-a5a4a4",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 0,
+      "cpu_total": 64,
+      "mem_free_mb": 76454,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785676705,
+          8
+        ]
+      ],
+      "free_at": 1785676705,
+      "free_at_n": 8
+    },
+    {
+      "name": "n-d4ed3a",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 21,
+      "cpu_total": 64,
+      "mem_free_mb": 67949,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785884615,
+          8
+        ]
+      ],
+      "free_at": 1785884615,
+      "free_at_n": 8
+    },
+    {
+      "name": "n-dc4676",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 22,
+      "cpu_total": 64,
+      "mem_free_mb": 220714,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785661233,
+          4
+        ],
+        [
+          1785787494,
+          2
+        ],
+        [
+          1785900523,
+          1
+        ]
+      ],
+      "free_at": 1785661233,
+      "free_at_n": 4
+    },
+    {
+      "name": "n-e1483a",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 6,
+      "cpu_total": 64,
+      "mem_free_mb": 115967,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785709929,
+          1
+        ],
+        [
+          1785741935,
+          1
+        ],
+        [
+          1785773799,
+          1
+        ],
+        [
+          1785869102,
+          4
+        ]
+      ],
+      "free_at": 1785709929,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-b20ead",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 19,
+      "cpu_total": 64,
+      "mem_free_mb": 222285,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [
+        [
+          1785853330,
+          4
+        ],
+        [
+          1785890554,
+          4
+        ]
+      ],
+      "free_at": 1785853330,
+      "free_at_n": 4
+    },
+    {
+      "name": "n-ffb1c3",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a100",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 46.381
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-45025d",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 52,
+      "cpu_total": 64,
+      "mem_free_mb": 417437,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 2,
+          "free": 6,
+          "grantable": 6,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785904131,
+          2
+        ]
+      ],
+      "free_at": 1785904131,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-8723f5",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 15,
+      "cpu_total": 64,
+      "mem_free_mb": 238375,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785745386,
+          1
+        ],
+        [
+          1785764907,
+          2
+        ],
+        [
+          1785769715,
+          4
+        ]
+      ],
+      "free_at": 1785745386,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-a7c738",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-8f8558",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 18,
+      "cpu_total": 64,
+      "mem_free_mb": 31613,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785682647,
+          3
+        ],
+        [
+          1785724098,
+          2
+        ],
+        [
+          1785763494,
+          1
+        ],
+        [
+          1785865655,
+          2
+        ]
+      ],
+      "free_at": 1785682647,
+      "free_at_n": 3
+    },
+    {
+      "name": "n-452c8f",
+      "state": "DOWN",
+      "flags": [
+        "DRAIN"
+      ],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": false,
+      "reserved": false,
+      "cpu_free": 25,
+      "cpu_total": 64,
+      "mem_free_mb": 69415,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 0,
+          "blocked": "offline",
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-56993b",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 18,
+      "cpu_total": 64,
+      "mem_free_mb": 203038,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785695803,
+          1
+        ],
+        [
+          1785769011,
+          4
+        ],
+        [
+          1785773725,
+          2
+        ]
+      ],
+      "free_at": 1785695803,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-82df78",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-5a1c0d",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 14,
+      "cpu_total": 64,
+      "mem_free_mb": 8185,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785812815,
+          1
+        ],
+        [
+          1785871854,
+          1
+        ],
+        [
+          1785898139,
+          6
+        ]
+      ],
+      "free_at": 1785812815,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-e80f9b",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 12,
+      "cpu_total": 64,
+      "mem_free_mb": 103264,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785779697,
+          1
+        ],
+        [
+          1785839843,
+          1
+        ],
+        [
+          1785845584,
+          5
+        ]
+      ],
+      "free_at": 1785779697,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-569d9d",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 2,
+      "cpu_total": 64,
+      "mem_free_mb": 191850,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785678439,
+          7
+        ],
+        [
+          1785684402,
+          1
+        ]
+      ],
+      "free_at": 1785678439,
+      "free_at_n": 7
+    },
+    {
+      "name": "n-8accd4",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-949f04",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 38,
+      "cpu_total": 64,
+      "mem_free_mb": 321850,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 4,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785752078,
+          4
+        ]
+      ],
+      "free_at": 1785752078,
+      "free_at_n": 4
+    },
+    {
+      "name": "n-df68f4",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 51,
+      "cpu_total": 64,
+      "mem_free_mb": 435096,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a6000",
+          "variant": null,
+          "total": 8,
+          "used": 2,
+          "free": 6,
+          "grantable": 6,
+          "blocked": null,
+          "mig": false,
+          "su": 14.273
+        }
+      ],
+      "releases": [
+        [
+          1785680782,
+          1
+        ],
+        [
+          1785725598,
+          1
+        ]
+      ],
+      "free_at": 1785680782,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-b88dda",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 51,
+      "cpu_total": 64,
+      "mem_free_mb": 415785,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 2,
+          "free": 6,
+          "grantable": 6,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785732657,
+          1
+        ],
+        [
+          1785762785,
+          1
+        ]
+      ],
+      "free_at": 1785732657,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-8181d7",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 35,
+      "cpu_total": 64,
+      "mem_free_mb": 295899,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 4,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785689770,
+          2
+        ],
+        [
+          1785789967,
+          2
+        ]
+      ],
+      "free_at": 1785689770,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-6e92d3",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 26,
+      "cpu_total": 64,
+      "mem_free_mb": 196559,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785671856,
+          2
+        ],
+        [
+          1785673116,
+          4
+        ],
+        [
+          1785755260,
+          1
+        ],
+        [
+          1785915732,
+          1
+        ]
+      ],
+      "free_at": 1785671856,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-c74a8b",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 34,
+      "cpu_total": 64,
+      "mem_free_mb": 325760,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 4,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785787707,
+          4
+        ]
+      ],
+      "free_at": 1785787707,
+      "free_at_n": 4
+    },
+    {
+      "name": "n-cb6359",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 25,
+      "cpu_total": 64,
+      "mem_free_mb": 185317,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 8,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785711953,
+          1
+        ],
+        [
+          1785766778,
+          2
+        ],
+        [
+          1785823492,
+          1
+        ],
+        [
+          1785848303,
+          2
+        ],
+        [
+          1785891671,
+          1
+        ],
+        [
+          1785902671,
+          1
+        ]
+      ],
+      "free_at": 1785711953,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-d6307e",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 29,
+      "cpu_total": 64,
+      "mem_free_mb": 276295,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [
+        [
+          1785681692,
+          1
+        ],
+        [
+          1785733813,
+          1
+        ],
+        [
+          1785736841,
+          2
+        ],
+        [
+          1785807148,
+          1
+        ],
+        [
+          1785864648,
+          2
+        ]
+      ],
+      "free_at": 1785681692,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-fb66f1",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-d5e0d7",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 64,
+      "cpu_total": 64,
+      "mem_free_mb": 524288,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "a40",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 18.669
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-be0d6b",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 13,
+      "cpu_total": 40,
+      "mem_free_mb": 6406,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 4,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785724936,
+          3
+        ],
+        [
+          1785813758,
+          1
+        ]
+      ],
+      "free_at": 1785724936,
+      "free_at_n": 3
+    },
+    {
+      "name": "n-549748",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 21,
+      "cpu_total": 40,
+      "mem_free_mb": 199452,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 2,
+          "free": 2,
+          "grantable": 2,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785693149,
+          1
+        ],
+        [
+          1785743971,
+          1
+        ]
+      ],
+      "free_at": 1785693149,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-9fdc59",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 20,
+      "cpu_total": 40,
+      "mem_free_mb": 274321,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 2,
+          "free": 2,
+          "grantable": 2,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785689357,
+          2
+        ]
+      ],
+      "free_at": 1785689357,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-92f93b",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 9,
+      "cpu_total": 40,
+      "mem_free_mb": 186013,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 4,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785712409,
+          1
+        ],
+        [
+          1785850669,
+          1
+        ],
+        [
+          1785855798,
+          2
+        ]
+      ],
+      "free_at": 1785712409,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-25bfec",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 32,
+      "cpu_total": 40,
+      "mem_free_mb": 331960,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 1,
+          "free": 3,
+          "grantable": 3,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785883846,
+          1
+        ]
+      ],
+      "free_at": 1785883846,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-472a2b",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 0,
+      "cpu_total": 40,
+      "mem_free_mb": 136151,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 4,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785739730,
+          1
+        ],
+        [
+          1785818686,
+          1
+        ],
+        [
+          1785845808,
+          2
+        ]
+      ],
+      "free_at": 1785739730,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-d927e6",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 25,
+      "cpu_total": 40,
+      "mem_free_mb": 239175,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 2,
+          "free": 2,
+          "grantable": 2,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785676934,
+          1
+        ],
+        [
+          1785862748,
+          1
+        ]
+      ],
+      "free_at": 1785676934,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-70881c",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 14,
+      "cpu_total": 40,
+      "mem_free_mb": 189399,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 3,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785768235,
+          2
+        ],
+        [
+          1785876758,
+          1
+        ]
+      ],
+      "free_at": 1785768235,
+      "free_at_n": 2
+    },
+    {
+      "name": "n-7b9041",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 2,
+      "cpu_total": 40,
+      "mem_free_mb": 113561,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 4,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785813018,
+          1
+        ],
+        [
+          1785861536,
+          3
+        ]
+      ],
+      "free_at": 1785813018,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-f5c10a",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 14,
+      "cpu_total": 40,
+      "mem_free_mb": 162183,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 4,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785684917,
+          1
+        ],
+        [
+          1785778508,
+          1
+        ],
+        [
+          1785801387,
+          1
+        ],
+        [
+          1785845779,
+          1
+        ]
+      ],
+      "free_at": 1785684917,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-4ce510",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 31,
+      "cpu_total": 40,
+      "mem_free_mb": 325745,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 1,
+          "free": 3,
+          "grantable": 3,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [
+        [
+          1785843573,
+          1
+        ]
+      ],
+      "free_at": 1785843573,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-b7595c",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "bii-gpu",
+        "gpu"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 40,
+      "cpu_total": 40,
+      "mem_free_mb": 393216,
+      "mem_total_mb": 393216,
+      "gpus": [
+        {
+          "type": "v100",
+          "variant": null,
+          "total": 4,
+          "used": 0,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 2.096
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-19f4e0",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 32,
+      "cpu_total": 32,
+      "mem_free_mb": 262144,
+      "mem_total_mb": 262144,
+      "gpus": [
+        {
+          "type": "rtx3090",
+          "variant": null,
+          "total": 4,
+          "used": 0,
+          "free": 4,
+          "grantable": 4,
+          "blocked": null,
+          "mig": false,
+          "su": 11.323
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-de8ef5",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 16,
+      "cpu_total": 32,
+      "mem_free_mb": 151029,
+      "mem_total_mb": 262144,
+      "gpus": [
+        {
+          "type": "rtx3090",
+          "variant": null,
+          "total": 4,
+          "used": 3,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 11.323
+        }
+      ],
+      "releases": [
+        [
+          1785667658,
+          1
+        ],
+        [
+          1785840239,
+          1
+        ],
+        [
+          1785883540,
+          1
+        ]
+      ],
+      "free_at": 1785667658,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-e1ba03",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 16,
+      "cpu_total": 32,
+      "mem_free_mb": 145340,
+      "mem_total_mb": 262144,
+      "gpus": [
+        {
+          "type": "rtx3090",
+          "variant": null,
+          "total": 4,
+          "used": 3,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 11.323
+        }
+      ],
+      "releases": [
+        [
+          1785786382,
+          1
+        ],
+        [
+          1785873765,
+          2
+        ]
+      ],
+      "free_at": 1785786382,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-170349",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 27,
+      "cpu_total": 32,
+      "mem_free_mb": 203844,
+      "mem_total_mb": 262144,
+      "gpus": [
+        {
+          "type": "rtx3090",
+          "variant": null,
+          "total": 4,
+          "used": 1,
+          "free": 3,
+          "grantable": 3,
+          "blocked": null,
+          "mig": false,
+          "su": 11.323
+        }
+      ],
+      "releases": [
+        [
+          1785758516,
+          1
+        ]
+      ],
+      "free_at": 1785758516,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-f93e31",
+      "state": "MIXED",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 6,
+      "cpu_total": 32,
+      "mem_free_mb": 44723,
+      "mem_total_mb": 196608,
+      "gpus": [
+        {
+          "type": "rtx2080",
+          "variant": null,
+          "total": 8,
+          "used": 7,
+          "free": 1,
+          "grantable": 1,
+          "blocked": null,
+          "mig": false,
+          "su": 7.757
+        }
+      ],
+      "releases": [
+        [
+          1785683528,
+          1
+        ],
+        [
+          1785713710,
+          1
+        ],
+        [
+          1785715331,
+          1
+        ],
+        [
+          1785739320,
+          4
+        ]
+      ],
+      "free_at": 1785683528,
+      "free_at_n": 1
+    },
+    {
+      "name": "n-128f8b",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "interactive"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 32,
+      "cpu_total": 32,
+      "mem_free_mb": 196608,
+      "mem_total_mb": 196608,
+      "gpus": [
+        {
+          "type": "rtx2080",
+          "variant": null,
+          "total": 8,
+          "used": 0,
+          "free": 8,
+          "grantable": 8,
+          "blocked": null,
+          "mig": false,
+          "su": 7.757
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-bdaeae",
+      "state": "IDLE",
+      "flags": [],
+      "partitions": [
+        "gpu-mig"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 96,
+      "cpu_total": 96,
+      "mem_free_mb": 1048576,
+      "mem_total_mb": 1048576,
+      "gpus": [
+        {
+          "type": "1g.24gb",
+          "variant": null,
+          "total": 32,
+          "used": 0,
+          "free": 32,
+          "grantable": 32,
+          "blocked": null,
+          "mig": true,
+          "su": 0.0
+        }
+      ],
+      "releases": [],
+      "free_at": null,
+      "free_at_n": 0
+    },
+    {
+      "name": "n-fec538",
+      "state": "ALLOCATED",
+      "flags": [],
+      "partitions": [
+        "gpu-mig"
+      ],
+      "healthy": true,
+      "reserved": false,
+      "cpu_free": 19,
+      "cpu_total": 64,
+      "mem_free_mb": 154207,
+      "mem_total_mb": 524288,
+      "gpus": [
+        {
+          "type": "1g.10gb",
+          "variant": null,
+          "total": 56,
+          "used": 56,
+          "free": 0,
+          "grantable": 0,
+          "blocked": null,
+          "mig": true,
+          "su": 0.0
+        }
+      ],
+      "releases": [
+        [
+          1785722253,
+          55
+        ],
+        [
+          1785813619,
+          1
+        ]
+      ],
+      "free_at": 1785722253,
+      "free_at_n": 55
+    }
+  ],
+  "demand": [
+    {
+      "partitions": [
+        "interactive"
+      ],
+      "type": "a40",
+      "jobs": 3,
+      "gpus": 14,
+      "est_start": 1785694148
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "a6000",
+      "jobs": 4,
+      "gpus": 11,
+      "est_start": 1785673904
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "a100",
+      "jobs": 2,
+      "gpus": 9,
+      "est_start": 1785741254
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "v100",
+      "jobs": 2,
+      "gpus": 8,
+      "est_start": 1785811244
+    },
+    {
+      "partitions": [
+        "bii-gpu"
+      ],
+      "type": "a6000",
+      "jobs": 1,
+      "gpus": 8,
+      "est_start": 1785756155
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "b200",
+      "jobs": 2,
+      "gpus": 6,
+      "est_start": 1785718921
+    },
+    {
+      "partitions": [
+        "interactive"
+      ],
+      "type": "a100",
+      "jobs": 1,
+      "gpus": 4,
+      "est_start": 1785699483
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "rtx_pro_6000",
+      "jobs": 3,
+      "gpus": 4,
+      "est_start": 1785683034
+    },
+    {
+      "partitions": [
+        "gpu"
+      ],
+      "type": "a40",
+      "jobs": 1,
+      "gpus": 4,
+      "est_start": 1785696874
+    },
+    {
+      "partitions": [
+        "bii-gpu"
+      ],
+      "type": "a100",
+      "jobs": 2,
+      "gpus": 2,
+      "est_start": 1785759568
+    },
+    {
+      "partitions": [
+        "bii-gpu"
+      ],
+      "type": "v100",
+      "jobs": 1,
+      "gpus": 1,
+      "est_start": 1785785580
+    }
+  ],
+  "untyped": {
+    "jobs": 18,
+    "gpus": 59,
+    "rows": [
+      {
+        "partitions": [
+          "gpu"
+        ],
+        "jobs": 8,
+        "gpus": 31
+      },
+      {
+        "partitions": [
+          "interactive"
+        ],
+        "jobs": 3,
+        "gpus": 3
+      },
+      {
+        "partitions": [
+          "bii-gpu"
+        ],
+        "jobs": 7,
+        "gpus": 25
+      }
+    ]
+  },
+  "history": [
+    {
+      "t": 1785570431,
+      "f": {
+        "a6000": 62,
+        "a100": 67,
+        "a40": 54,
+        "rtx_pro_6000": 36,
+        "v100": 30,
+        "b200": 26,
+        "rtx3090": 11,
+        "rtx2080": 15,
+        "1g.24gb": 6,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 120
+    },
+    {
+      "t": 1785571031,
+      "f": {
+        "a6000": 8,
+        "a100": 7,
+        "a40": 66,
+        "rtx_pro_6000": 47,
+        "v100": 37,
+        "b200": 28,
+        "rtx3090": 0,
+        "rtx2080": 15,
+        "1g.24gb": 46,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 92
+    },
+    {
+      "t": 1785571631,
+      "f": {
+        "a6000": 60,
+        "a100": 24,
+        "a40": 11,
+        "rtx_pro_6000": 42,
+        "v100": 29,
+        "b200": 0,
+        "rtx3090": 7,
+        "rtx2080": 2,
+        "1g.24gb": 46,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 61
+    },
+    {
+      "t": 1785572231,
+      "f": {
+        "a6000": 65,
+        "a100": 34,
+        "a40": 6,
+        "rtx_pro_6000": 7,
+        "v100": 3,
+        "b200": 12,
+        "rtx3090": 7,
+        "rtx2080": 3,
+        "1g.24gb": 28,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 153
+    },
+    {
+      "t": 1785572831,
+      "f": {
+        "a6000": 44,
+        "a100": 70,
+        "a40": 56,
+        "rtx_pro_6000": 17,
+        "v100": 6,
+        "b200": 30,
+        "rtx3090": 8,
+        "rtx2080": 15,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 85
+    },
+    {
+      "t": 1785573431,
+      "f": {
+        "a6000": 42,
+        "a100": 14,
+        "a40": 64,
+        "rtx_pro_6000": 33,
+        "v100": 18,
+        "b200": 23,
+        "rtx3090": 13,
+        "rtx2080": 3,
+        "1g.24gb": 25,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 68
+    },
+    {
+      "t": 1785574031,
+      "f": {
+        "a6000": 66,
+        "a100": 83,
+        "a40": 40,
+        "rtx_pro_6000": 41,
+        "v100": 27,
+        "b200": 22,
+        "rtx3090": 19,
+        "rtx2080": 2,
+        "1g.24gb": 58,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 52
+    },
+    {
+      "t": 1785574631,
+      "f": {
+        "a6000": 93,
+        "a100": 41,
+        "a40": 17,
+        "rtx_pro_6000": 19,
+        "v100": 8,
+        "b200": 32,
+        "rtx3090": 19,
+        "rtx2080": 9,
+        "1g.24gb": 24,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 70
+    },
+    {
+      "t": 1785575231,
+      "f": {
+        "a6000": 72,
+        "a100": 80,
+        "a40": 2,
+        "rtx_pro_6000": 35,
+        "v100": 18,
+        "b200": 0,
+        "rtx3090": 16,
+        "rtx2080": 19,
+        "1g.24gb": 11,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 39
+    },
+    {
+      "t": 1785575831,
+      "f": {
+        "a6000": 20,
+        "a100": 9,
+        "a40": 35,
+        "rtx_pro_6000": 13,
+        "v100": 18,
+        "b200": 8,
+        "rtx3090": 16,
+        "rtx2080": 11,
+        "1g.24gb": 35,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 33
+    },
+    {
+      "t": 1785576431,
+      "f": {
+        "a6000": 78,
+        "a100": 21,
+        "a40": 14,
+        "rtx_pro_6000": 47,
+        "v100": 32,
+        "b200": 11,
+        "rtx3090": 13,
+        "rtx2080": 14,
+        "1g.24gb": 33,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 111
+    },
+    {
+      "t": 1785577031,
+      "f": {
+        "a6000": 93,
+        "a100": 74,
+        "a40": 52,
+        "rtx_pro_6000": 41,
+        "v100": 13,
+        "b200": 11,
+        "rtx3090": 11,
+        "rtx2080": 10,
+        "1g.24gb": 36,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 49
+    },
+    {
+      "t": 1785577631,
+      "f": {
+        "a6000": 1,
+        "a100": 8,
+        "a40": 59,
+        "rtx_pro_6000": 21,
+        "v100": 21,
+        "b200": 20,
+        "rtx3090": 0,
+        "rtx2080": 0,
+        "1g.24gb": 57,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 82
+    },
+    {
+      "t": 1785578231,
+      "f": {
+        "a6000": 83,
+        "a100": 41,
+        "a40": 34,
+        "rtx_pro_6000": 15,
+        "v100": 19,
+        "b200": 3,
+        "rtx3090": 2,
+        "rtx2080": 19,
+        "1g.24gb": 61,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 167
+    },
+    {
+      "t": 1785578831,
+      "f": {
+        "a6000": 86,
+        "a100": 66,
+        "a40": 36,
+        "rtx_pro_6000": 20,
+        "v100": 21,
+        "b200": 3,
+        "rtx3090": 13,
+        "rtx2080": 17,
+        "1g.24gb": 63,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 66
+    },
+    {
+      "t": 1785579431,
+      "f": {
+        "a6000": 73,
+        "a100": 27,
+        "a40": 13,
+        "rtx_pro_6000": 8,
+        "v100": 29,
+        "b200": 15,
+        "rtx3090": 4,
+        "rtx2080": 12,
+        "1g.24gb": 11,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 23
+    },
+    {
+      "t": 1785580031,
+      "f": {
+        "a6000": 54,
+        "a100": 52,
+        "a40": 14,
+        "rtx_pro_6000": 22,
+        "v100": 35,
+        "b200": 24,
+        "rtx3090": 18,
+        "rtx2080": 15,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 63
+    },
+    {
+      "t": 1785580631,
+      "f": {
+        "a6000": 41,
+        "a100": 7,
+        "a40": 18,
+        "rtx_pro_6000": 46,
+        "v100": 21,
+        "b200": 9,
+        "rtx3090": 6,
+        "rtx2080": 14,
+        "1g.24gb": 56,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 147
+    },
+    {
+      "t": 1785581231,
+      "f": {
+        "a6000": 73,
+        "a100": 62,
+        "a40": 53,
+        "rtx_pro_6000": 25,
+        "v100": 35,
+        "b200": 17,
+        "rtx3090": 11,
+        "rtx2080": 2,
+        "1g.24gb": 57,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 110
+    },
+    {
+      "t": 1785581831,
+      "f": {
+        "a6000": 12,
+        "a100": 13,
+        "a40": 36,
+        "rtx_pro_6000": 23,
+        "v100": 13,
+        "b200": 10,
+        "rtx3090": 11,
+        "rtx2080": 6,
+        "1g.24gb": 44,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 150
+    },
+    {
+      "t": 1785582431,
+      "f": {
+        "a6000": 10,
+        "a100": 34,
+        "a40": 32,
+        "rtx_pro_6000": 37,
+        "v100": 1,
+        "b200": 4,
+        "rtx3090": 6,
+        "rtx2080": 16,
+        "1g.24gb": 37,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 78
+    },
+    {
+      "t": 1785583031,
+      "f": {
+        "a6000": 89,
+        "a100": 13,
+        "a40": 67,
+        "rtx_pro_6000": 43,
+        "v100": 32,
+        "b200": 5,
+        "rtx3090": 2,
+        "rtx2080": 13,
+        "1g.24gb": 45,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 141
+    },
+    {
+      "t": 1785583631,
+      "f": {
+        "a6000": 79,
+        "a100": 81,
+        "a40": 10,
+        "rtx_pro_6000": 20,
+        "v100": 13,
+        "b200": 31,
+        "rtx3090": 15,
+        "rtx2080": 17,
+        "1g.24gb": 53,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 47
+    },
+    {
+      "t": 1785584231,
+      "f": {
+        "a6000": 29,
+        "a100": 48,
+        "a40": 59,
+        "rtx_pro_6000": 26,
+        "v100": 21,
+        "b200": 7,
+        "rtx3090": 17,
+        "rtx2080": 9,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 28
+    },
+    {
+      "t": 1785584831,
+      "f": {
+        "a6000": 7,
+        "a100": 74,
+        "a40": 45,
+        "rtx_pro_6000": 32,
+        "v100": 28,
+        "b200": 0,
+        "rtx3090": 4,
+        "rtx2080": 12,
+        "1g.24gb": 5,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 45
+    },
+    {
+      "t": 1785585431,
+      "f": {
+        "a6000": 59,
+        "a100": 22,
+        "a40": 31,
+        "rtx_pro_6000": 35,
+        "v100": 25,
+        "b200": 15,
+        "rtx3090": 6,
+        "rtx2080": 9,
+        "1g.24gb": 6,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 178
+    },
+    {
+      "t": 1785586031,
+      "f": {
+        "a6000": 78,
+        "a100": 7,
+        "a40": 28,
+        "rtx_pro_6000": 29,
+        "v100": 8,
+        "b200": 24,
+        "rtx3090": 0,
+        "rtx2080": 2,
+        "1g.24gb": 20,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 176
+    },
+    {
+      "t": 1785586631,
+      "f": {
+        "a6000": 33,
+        "a100": 76,
+        "a40": 21,
+        "rtx_pro_6000": 32,
+        "v100": 25,
+        "b200": 3,
+        "rtx3090": 13,
+        "rtx2080": 4,
+        "1g.24gb": 41,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 120
+    },
+    {
+      "t": 1785587231,
+      "f": {
+        "a6000": 40,
+        "a100": 34,
+        "a40": 30,
+        "rtx_pro_6000": 7,
+        "v100": 21,
+        "b200": 26,
+        "rtx3090": 17,
+        "rtx2080": 15,
+        "1g.24gb": 21,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 174
+    },
+    {
+      "t": 1785587831,
+      "f": {
+        "a6000": 21,
+        "a100": 48,
+        "a40": 47,
+        "rtx_pro_6000": 7,
+        "v100": 30,
+        "b200": 16,
+        "rtx3090": 14,
+        "rtx2080": 9,
+        "1g.24gb": 39,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 49
+    },
+    {
+      "t": 1785588431,
+      "f": {
+        "a6000": 38,
+        "a100": 8,
+        "a40": 15,
+        "rtx_pro_6000": 4,
+        "v100": 14,
+        "b200": 28,
+        "rtx3090": 11,
+        "rtx2080": 3,
+        "1g.24gb": 61,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 151
+    },
+    {
+      "t": 1785589031,
+      "f": {
+        "a6000": 51,
+        "a100": 74,
+        "a40": 0,
+        "rtx_pro_6000": 28,
+        "v100": 1,
+        "b200": 1,
+        "rtx3090": 13,
+        "rtx2080": 2,
+        "1g.24gb": 67,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 135
+    },
+    {
+      "t": 1785589631,
+      "f": {
+        "a6000": 39,
+        "a100": 13,
+        "a40": 43,
+        "rtx_pro_6000": 7,
+        "v100": 19,
+        "b200": 29,
+        "rtx3090": 10,
+        "rtx2080": 12,
+        "1g.24gb": 23,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 118
+    },
+    {
+      "t": 1785590231,
+      "f": {
+        "a6000": 38,
+        "a100": 63,
+        "a40": 10,
+        "rtx_pro_6000": 31,
+        "v100": 26,
+        "b200": 5,
+        "rtx3090": 4,
+        "rtx2080": 8,
+        "1g.24gb": 22,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 122
+    },
+    {
+      "t": 1785590831,
+      "f": {
+        "a6000": 27,
+        "a100": 58,
+        "a40": 34,
+        "rtx_pro_6000": 18,
+        "v100": 19,
+        "b200": 19,
+        "rtx3090": 4,
+        "rtx2080": 8,
+        "1g.24gb": 67,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 159
+    },
+    {
+      "t": 1785591431,
+      "f": {
+        "a6000": 32,
+        "a100": 5,
+        "a40": 36,
+        "rtx_pro_6000": 20,
+        "v100": 35,
+        "b200": 24,
+        "rtx3090": 1,
+        "rtx2080": 8,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 54
+    },
+    {
+      "t": 1785592031,
+      "f": {
+        "a6000": 55,
+        "a100": 44,
+        "a40": 35,
+        "rtx_pro_6000": 18,
+        "v100": 8,
+        "b200": 22,
+        "rtx3090": 19,
+        "rtx2080": 5,
+        "1g.24gb": 40,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 121
+    },
+    {
+      "t": 1785592631,
+      "f": {
+        "a6000": 41,
+        "a100": 3,
+        "a40": 30,
+        "rtx_pro_6000": 10,
+        "v100": 1,
+        "b200": 24,
+        "rtx3090": 3,
+        "rtx2080": 19,
+        "1g.24gb": 34,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 25
+    },
+    {
+      "t": 1785593231,
+      "f": {
+        "a6000": 51,
+        "a100": 45,
+        "a40": 51,
+        "rtx_pro_6000": 39,
+        "v100": 0,
+        "b200": 32,
+        "rtx3090": 15,
+        "rtx2080": 13,
+        "1g.24gb": 44,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 124
+    },
+    {
+      "t": 1785593831,
+      "f": {
+        "a6000": 57,
+        "a100": 4,
+        "a40": 37,
+        "rtx_pro_6000": 15,
+        "v100": 3,
+        "b200": 11,
+        "rtx3090": 0,
+        "rtx2080": 13,
+        "1g.24gb": 8,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 46
+    },
+    {
+      "t": 1785594431,
+      "f": {
+        "a6000": 30,
+        "a100": 9,
+        "a40": 6,
+        "rtx_pro_6000": 13,
+        "v100": 7,
+        "b200": 13,
+        "rtx3090": 5,
+        "rtx2080": 1,
+        "1g.24gb": 52,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 114
+    },
+    {
+      "t": 1785595031,
+      "f": {
+        "a6000": 32,
+        "a100": 62,
+        "a40": 56,
+        "rtx_pro_6000": 28,
+        "v100": 30,
+        "b200": 10,
+        "rtx3090": 9,
+        "rtx2080": 18,
+        "1g.24gb": 36,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 33
+    },
+    {
+      "t": 1785595631,
+      "f": {
+        "a6000": 29,
+        "a100": 53,
+        "a40": 13,
+        "rtx_pro_6000": 5,
+        "v100": 33,
+        "b200": 3,
+        "rtx3090": 3,
+        "rtx2080": 10,
+        "1g.24gb": 40,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 78
+    },
+    {
+      "t": 1785596231,
+      "f": {
+        "a6000": 70,
+        "a100": 67,
+        "a40": 42,
+        "rtx_pro_6000": 43,
+        "v100": 4,
+        "b200": 19,
+        "rtx3090": 4,
+        "rtx2080": 6,
+        "1g.24gb": 20,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 92
+    },
+    {
+      "t": 1785596831,
+      "f": {
+        "a6000": 37,
+        "a100": 25,
+        "a40": 67,
+        "rtx_pro_6000": 3,
+        "v100": 31,
+        "b200": 25,
+        "rtx3090": 19,
+        "rtx2080": 1,
+        "1g.24gb": 58,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 129
+    },
+    {
+      "t": 1785597431,
+      "f": {
+        "a6000": 11,
+        "a100": 33,
+        "a40": 5,
+        "rtx_pro_6000": 35,
+        "v100": 8,
+        "b200": 32,
+        "rtx3090": 0,
+        "rtx2080": 8,
+        "1g.24gb": 22,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 120
+    },
+    {
+      "t": 1785598031,
+      "f": {
+        "a6000": 75,
+        "a100": 7,
+        "a40": 47,
+        "rtx_pro_6000": 35,
+        "v100": 5,
+        "b200": 16,
+        "rtx3090": 6,
+        "rtx2080": 11,
+        "1g.24gb": 52,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 84
+    },
+    {
+      "t": 1785598631,
+      "f": {
+        "a6000": 48,
+        "a100": 71,
+        "a40": 56,
+        "rtx_pro_6000": 12,
+        "v100": 26,
+        "b200": 8,
+        "rtx3090": 11,
+        "rtx2080": 7,
+        "1g.24gb": 33,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 113
+    },
+    {
+      "t": 1785599231,
+      "f": {
+        "a6000": 27,
+        "a100": 73,
+        "a40": 52,
+        "rtx_pro_6000": 18,
+        "v100": 29,
+        "b200": 13,
+        "rtx3090": 7,
+        "rtx2080": 0,
+        "1g.24gb": 34,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 171
+    },
+    {
+      "t": 1785599831,
+      "f": {
+        "a6000": 11,
+        "a100": 33,
+        "a40": 42,
+        "rtx_pro_6000": 18,
+        "v100": 19,
+        "b200": 29,
+        "rtx3090": 10,
+        "rtx2080": 14,
+        "1g.24gb": 6,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 143
+    },
+    {
+      "t": 1785600431,
+      "f": {
+        "a6000": 63,
+        "a100": 29,
+        "a40": 49,
+        "rtx_pro_6000": 43,
+        "v100": 19,
+        "b200": 29,
+        "rtx3090": 6,
+        "rtx2080": 2,
+        "1g.24gb": 17,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 96
+    },
+    {
+      "t": 1785601031,
+      "f": {
+        "a6000": 73,
+        "a100": 76,
+        "a40": 61,
+        "rtx_pro_6000": 8,
+        "v100": 23,
+        "b200": 6,
+        "rtx3090": 12,
+        "rtx2080": 19,
+        "1g.24gb": 11,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 60
+    },
+    {
+      "t": 1785601631,
+      "f": {
+        "a6000": 59,
+        "a100": 70,
+        "a40": 17,
+        "rtx_pro_6000": 24,
+        "v100": 23,
+        "b200": 12,
+        "rtx3090": 12,
+        "rtx2080": 15,
+        "1g.24gb": 45,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 58
+    },
+    {
+      "t": 1785602231,
+      "f": {
+        "a6000": 93,
+        "a100": 79,
+        "a40": 6,
+        "rtx_pro_6000": 24,
+        "v100": 21,
+        "b200": 11,
+        "rtx3090": 7,
+        "rtx2080": 6,
+        "1g.24gb": 25,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 96
+    },
+    {
+      "t": 1785602831,
+      "f": {
+        "a6000": 38,
+        "a100": 17,
+        "a40": 15,
+        "rtx_pro_6000": 27,
+        "v100": 23,
+        "b200": 14,
+        "rtx3090": 15,
+        "rtx2080": 16,
+        "1g.24gb": 55,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 151
+    },
+    {
+      "t": 1785603431,
+      "f": {
+        "a6000": 28,
+        "a100": 54,
+        "a40": 19,
+        "rtx_pro_6000": 29,
+        "v100": 8,
+        "b200": 11,
+        "rtx3090": 19,
+        "rtx2080": 17,
+        "1g.24gb": 57,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 58
+    },
+    {
+      "t": 1785604031,
+      "f": {
+        "a6000": 31,
+        "a100": 13,
+        "a40": 29,
+        "rtx_pro_6000": 22,
+        "v100": 27,
+        "b200": 27,
+        "rtx3090": 6,
+        "rtx2080": 18,
+        "1g.24gb": 12,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 170
+    },
+    {
+      "t": 1785604631,
+      "f": {
+        "a6000": 86,
+        "a100": 33,
+        "a40": 2,
+        "rtx_pro_6000": 0,
+        "v100": 0,
+        "b200": 30,
+        "rtx3090": 6,
+        "rtx2080": 13,
+        "1g.24gb": 3,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 67
+    },
+    {
+      "t": 1785605231,
+      "f": {
+        "a6000": 17,
+        "a100": 35,
+        "a40": 6,
+        "rtx_pro_6000": 27,
+        "v100": 36,
+        "b200": 20,
+        "rtx3090": 4,
+        "rtx2080": 11,
+        "1g.24gb": 14,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 49
+    },
+    {
+      "t": 1785605831,
+      "f": {
+        "a6000": 10,
+        "a100": 51,
+        "a40": 27,
+        "rtx_pro_6000": 46,
+        "v100": 8,
+        "b200": 12,
+        "rtx3090": 14,
+        "rtx2080": 2,
+        "1g.24gb": 36,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 138
+    },
+    {
+      "t": 1785606431,
+      "f": {
+        "a6000": 64,
+        "a100": 38,
+        "a40": 11,
+        "rtx_pro_6000": 35,
+        "v100": 29,
+        "b200": 16,
+        "rtx3090": 11,
+        "rtx2080": 12,
+        "1g.24gb": 68,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 137
+    },
+    {
+      "t": 1785607031,
+      "f": {
+        "a6000": 83,
+        "a100": 43,
+        "a40": 55,
+        "rtx_pro_6000": 10,
+        "v100": 32,
+        "b200": 17,
+        "rtx3090": 17,
+        "rtx2080": 10,
+        "1g.24gb": 37,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 107
+    },
+    {
+      "t": 1785607631,
+      "f": {
+        "a6000": 15,
+        "a100": 74,
+        "a40": 31,
+        "rtx_pro_6000": 29,
+        "v100": 7,
+        "b200": 12,
+        "rtx3090": 16,
+        "rtx2080": 7,
+        "1g.24gb": 37,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 80
+    },
+    {
+      "t": 1785608231,
+      "f": {
+        "a6000": 70,
+        "a100": 35,
+        "a40": 62,
+        "rtx_pro_6000": 13,
+        "v100": 22,
+        "b200": 27,
+        "rtx3090": 2,
+        "rtx2080": 15,
+        "1g.24gb": 35,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 164
+    },
+    {
+      "t": 1785608831,
+      "f": {
+        "a6000": 73,
+        "a100": 24,
+        "a40": 18,
+        "rtx_pro_6000": 38,
+        "v100": 15,
+        "b200": 29,
+        "rtx3090": 10,
+        "rtx2080": 13,
+        "1g.24gb": 17,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 155
+    },
+    {
+      "t": 1785609431,
+      "f": {
+        "a6000": 89,
+        "a100": 66,
+        "a40": 31,
+        "rtx_pro_6000": 7,
+        "v100": 5,
+        "b200": 17,
+        "rtx3090": 3,
+        "rtx2080": 5,
+        "1g.24gb": 34,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 152
+    },
+    {
+      "t": 1785610031,
+      "f": {
+        "a6000": 73,
+        "a100": 19,
+        "a40": 31,
+        "rtx_pro_6000": 39,
+        "v100": 7,
+        "b200": 7,
+        "rtx3090": 9,
+        "rtx2080": 3,
+        "1g.24gb": 29,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 166
+    },
+    {
+      "t": 1785610631,
+      "f": {
+        "a6000": 36,
+        "a100": 77,
+        "a40": 40,
+        "rtx_pro_6000": 15,
+        "v100": 6,
+        "b200": 28,
+        "rtx3090": 13,
+        "rtx2080": 18,
+        "1g.24gb": 4,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 24
+    },
+    {
+      "t": 1785611231,
+      "f": {
+        "a6000": 16,
+        "a100": 22,
+        "a40": 32,
+        "rtx_pro_6000": 1,
+        "v100": 15,
+        "b200": 5,
+        "rtx3090": 10,
+        "rtx2080": 3,
+        "1g.24gb": 44,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 133
+    },
+    {
+      "t": 1785611831,
+      "f": {
+        "a6000": 27,
+        "a100": 39,
+        "a40": 65,
+        "rtx_pro_6000": 32,
+        "v100": 4,
+        "b200": 24,
+        "rtx3090": 13,
+        "rtx2080": 5,
+        "1g.24gb": 42,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 148
+    },
+    {
+      "t": 1785612431,
+      "f": {
+        "a6000": 64,
+        "a100": 2,
+        "a40": 9,
+        "rtx_pro_6000": 26,
+        "v100": 29,
+        "b200": 18,
+        "rtx3090": 17,
+        "rtx2080": 17,
+        "1g.24gb": 8,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 136
+    },
+    {
+      "t": 1785613031,
+      "f": {
+        "a6000": 41,
+        "a100": 68,
+        "a40": 21,
+        "rtx_pro_6000": 24,
+        "v100": 8,
+        "b200": 11,
+        "rtx3090": 6,
+        "rtx2080": 10,
+        "1g.24gb": 63,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 93
+    },
+    {
+      "t": 1785613631,
+      "f": {
+        "a6000": 38,
+        "a100": 2,
+        "a40": 16,
+        "rtx_pro_6000": 45,
+        "v100": 27,
+        "b200": 31,
+        "rtx3090": 19,
+        "rtx2080": 7,
+        "1g.24gb": 41,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 139
+    },
+    {
+      "t": 1785614231,
+      "f": {
+        "a6000": 9,
+        "a100": 12,
+        "a40": 27,
+        "rtx_pro_6000": 28,
+        "v100": 1,
+        "b200": 3,
+        "rtx3090": 2,
+        "rtx2080": 17,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 126
+    },
+    {
+      "t": 1785614831,
+      "f": {
+        "a6000": 51,
+        "a100": 33,
+        "a40": 36,
+        "rtx_pro_6000": 27,
+        "v100": 6,
+        "b200": 28,
+        "rtx3090": 18,
+        "rtx2080": 17,
+        "1g.24gb": 26,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 41
+    },
+    {
+      "t": 1785615431,
+      "f": {
+        "a6000": 66,
+        "a100": 15,
+        "a40": 53,
+        "rtx_pro_6000": 27,
+        "v100": 12,
+        "b200": 3,
+        "rtx3090": 5,
+        "rtx2080": 14,
+        "1g.24gb": 49,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 142
+    },
+    {
+      "t": 1785616031,
+      "f": {
+        "a6000": 13,
+        "a100": 28,
+        "a40": 67,
+        "rtx_pro_6000": 4,
+        "v100": 18,
+        "b200": 10,
+        "rtx3090": 6,
+        "rtx2080": 7,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 173
+    },
+    {
+      "t": 1785616631,
+      "f": {
+        "a6000": 87,
+        "a100": 65,
+        "a40": 31,
+        "rtx_pro_6000": 44,
+        "v100": 29,
+        "b200": 2,
+        "rtx3090": 9,
+        "rtx2080": 14,
+        "1g.24gb": 61,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 129
+    },
+    {
+      "t": 1785617231,
+      "f": {
+        "a6000": 77,
+        "a100": 56,
+        "a40": 55,
+        "rtx_pro_6000": 26,
+        "v100": 9,
+        "b200": 8,
+        "rtx3090": 14,
+        "rtx2080": 15,
+        "1g.24gb": 15,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 38
+    },
+    {
+      "t": 1785617831,
+      "f": {
+        "a6000": 84,
+        "a100": 48,
+        "a40": 59,
+        "rtx_pro_6000": 38,
+        "v100": 1,
+        "b200": 11,
+        "rtx3090": 2,
+        "rtx2080": 19,
+        "1g.24gb": 1,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 40
+    },
+    {
+      "t": 1785618431,
+      "f": {
+        "a6000": 40,
+        "a100": 3,
+        "a40": 41,
+        "rtx_pro_6000": 18,
+        "v100": 19,
+        "b200": 7,
+        "rtx3090": 0,
+        "rtx2080": 7,
+        "1g.24gb": 23,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 38
+    },
+    {
+      "t": 1785619031,
+      "f": {
+        "a6000": 53,
+        "a100": 19,
+        "a40": 39,
+        "rtx_pro_6000": 12,
+        "v100": 32,
+        "b200": 15,
+        "rtx3090": 1,
+        "rtx2080": 18,
+        "1g.24gb": 25,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 146
+    },
+    {
+      "t": 1785619631,
+      "f": {
+        "a6000": 89,
+        "a100": 44,
+        "a40": 48,
+        "rtx_pro_6000": 30,
+        "v100": 12,
+        "b200": 23,
+        "rtx3090": 16,
+        "rtx2080": 19,
+        "1g.24gb": 46,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 166
+    },
+    {
+      "t": 1785620231,
+      "f": {
+        "a6000": 73,
+        "a100": 65,
+        "a40": 0,
+        "rtx_pro_6000": 27,
+        "v100": 0,
+        "b200": 5,
+        "rtx3090": 18,
+        "rtx2080": 15,
+        "1g.24gb": 52,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 21
+    },
+    {
+      "t": 1785620831,
+      "f": {
+        "a6000": 82,
+        "a100": 71,
+        "a40": 50,
+        "rtx_pro_6000": 3,
+        "v100": 20,
+        "b200": 25,
+        "rtx3090": 5,
+        "rtx2080": 8,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 53
+    },
+    {
+      "t": 1785621431,
+      "f": {
+        "a6000": 8,
+        "a100": 71,
+        "a40": 22,
+        "rtx_pro_6000": 27,
+        "v100": 13,
+        "b200": 8,
+        "rtx3090": 6,
+        "rtx2080": 11,
+        "1g.24gb": 36,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 118
+    },
+    {
+      "t": 1785622031,
+      "f": {
+        "a6000": 92,
+        "a100": 75,
+        "a40": 9,
+        "rtx_pro_6000": 46,
+        "v100": 29,
+        "b200": 0,
+        "rtx3090": 11,
+        "rtx2080": 10,
+        "1g.24gb": 49,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 168
+    },
+    {
+      "t": 1785622631,
+      "f": {
+        "a6000": 38,
+        "a100": 71,
+        "a40": 16,
+        "rtx_pro_6000": 38,
+        "v100": 4,
+        "b200": 18,
+        "rtx3090": 9,
+        "rtx2080": 17,
+        "1g.24gb": 56,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 114
+    },
+    {
+      "t": 1785623231,
+      "f": {
+        "a6000": 86,
+        "a100": 29,
+        "a40": 18,
+        "rtx_pro_6000": 40,
+        "v100": 32,
+        "b200": 31,
+        "rtx3090": 4,
+        "rtx2080": 2,
+        "1g.24gb": 16,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 109
+    },
+    {
+      "t": 1785623831,
+      "f": {
+        "a6000": 50,
+        "a100": 7,
+        "a40": 49,
+        "rtx_pro_6000": 1,
+        "v100": 31,
+        "b200": 12,
+        "rtx3090": 18,
+        "rtx2080": 12,
+        "1g.24gb": 43,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 179
+    },
+    {
+      "t": 1785624431,
+      "f": {
+        "a6000": 64,
+        "a100": 51,
+        "a40": 48,
+        "rtx_pro_6000": 4,
+        "v100": 6,
+        "b200": 2,
+        "rtx3090": 13,
+        "rtx2080": 2,
+        "1g.24gb": 23,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 58
+    },
+    {
+      "t": 1785625031,
+      "f": {
+        "a6000": 26,
+        "a100": 65,
+        "a40": 6,
+        "rtx_pro_6000": 8,
+        "v100": 26,
+        "b200": 20,
+        "rtx3090": 14,
+        "rtx2080": 8,
+        "1g.24gb": 46,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 152
+    },
+    {
+      "t": 1785625631,
+      "f": {
+        "a6000": 77,
+        "a100": 69,
+        "a40": 31,
+        "rtx_pro_6000": 17,
+        "v100": 36,
+        "b200": 16,
+        "rtx3090": 13,
+        "rtx2080": 13,
+        "1g.24gb": 58,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 152
+    },
+    {
+      "t": 1785626231,
+      "f": {
+        "a6000": 39,
+        "a100": 40,
+        "a40": 21,
+        "rtx_pro_6000": 14,
+        "v100": 6,
+        "b200": 7,
+        "rtx3090": 13,
+        "rtx2080": 17,
+        "1g.24gb": 30,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 116
+    },
+    {
+      "t": 1785626831,
+      "f": {
+        "a6000": 40,
+        "a100": 10,
+        "a40": 11,
+        "rtx_pro_6000": 1,
+        "v100": 7,
+        "b200": 1,
+        "rtx3090": 14,
+        "rtx2080": 2,
+        "1g.24gb": 52,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 149
+    },
+    {
+      "t": 1785627431,
+      "f": {
+        "a6000": 64,
+        "a100": 20,
+        "a40": 32,
+        "rtx_pro_6000": 18,
+        "v100": 23,
+        "b200": 13,
+        "rtx3090": 15,
+        "rtx2080": 8,
+        "1g.24gb": 4,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 53
+    },
+    {
+      "t": 1785628031,
+      "f": {
+        "a6000": 78,
+        "a100": 40,
+        "a40": 43,
+        "rtx_pro_6000": 21,
+        "v100": 21,
+        "b200": 19,
+        "rtx3090": 10,
+        "rtx2080": 4,
+        "1g.24gb": 35,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 155
+    },
+    {
+      "t": 1785628631,
+      "f": {
+        "a6000": 68,
+        "a100": 77,
+        "a40": 20,
+        "rtx_pro_6000": 8,
+        "v100": 23,
+        "b200": 4,
+        "rtx3090": 17,
+        "rtx2080": 7,
+        "1g.24gb": 3,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 62
+    },
+    {
+      "t": 1785629231,
+      "f": {
+        "a6000": 76,
+        "a100": 76,
+        "a40": 4,
+        "rtx_pro_6000": 37,
+        "v100": 26,
+        "b200": 13,
+        "rtx3090": 8,
+        "rtx2080": 11,
+        "1g.24gb": 6,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 168
+    },
+    {
+      "t": 1785629831,
+      "f": {
+        "a6000": 4,
+        "a100": 34,
+        "a40": 5,
+        "rtx_pro_6000": 1,
+        "v100": 18,
+        "b200": 2,
+        "rtx3090": 5,
+        "rtx2080": 1,
+        "1g.24gb": 4,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 133
+    },
+    {
+      "t": 1785630431,
+      "f": {
+        "a6000": 54,
+        "a100": 29,
+        "a40": 13,
+        "rtx_pro_6000": 16,
+        "v100": 24,
+        "b200": 21,
+        "rtx3090": 4,
+        "rtx2080": 5,
+        "1g.24gb": 66,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 51
+    },
+    {
+      "t": 1785631031,
+      "f": {
+        "a6000": 41,
+        "a100": 25,
+        "a40": 8,
+        "rtx_pro_6000": 6,
+        "v100": 25,
+        "b200": 18,
+        "rtx3090": 16,
+        "rtx2080": 2,
+        "1g.24gb": 43,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 62
+    },
+    {
+      "t": 1785631631,
+      "f": {
+        "a6000": 25,
+        "a100": 40,
+        "a40": 50,
+        "rtx_pro_6000": 12,
+        "v100": 1,
+        "b200": 22,
+        "rtx3090": 19,
+        "rtx2080": 6,
+        "1g.24gb": 16,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 30
+    },
+    {
+      "t": 1785632231,
+      "f": {
+        "a6000": 53,
+        "a100": 45,
+        "a40": 9,
+        "rtx_pro_6000": 40,
+        "v100": 19,
+        "b200": 20,
+        "rtx3090": 19,
+        "rtx2080": 1,
+        "1g.24gb": 33,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 50
+    },
+    {
+      "t": 1785632831,
+      "f": {
+        "a6000": 67,
+        "a100": 45,
+        "a40": 67,
+        "rtx_pro_6000": 26,
+        "v100": 30,
+        "b200": 30,
+        "rtx3090": 17,
+        "rtx2080": 18,
+        "1g.24gb": 41,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 156
+    },
+    {
+      "t": 1785633431,
+      "f": {
+        "a6000": 57,
+        "a100": 55,
+        "a40": 45,
+        "rtx_pro_6000": 32,
+        "v100": 37,
+        "b200": 22,
+        "rtx3090": 4,
+        "rtx2080": 8,
+        "1g.24gb": 26,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 103
+    },
+    {
+      "t": 1785634031,
+      "f": {
+        "a6000": 54,
+        "a100": 0,
+        "a40": 23,
+        "rtx_pro_6000": 43,
+        "v100": 20,
+        "b200": 18,
+        "rtx3090": 2,
+        "rtx2080": 13,
+        "1g.24gb": 13,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 63
+    },
+    {
+      "t": 1785634631,
+      "f": {
+        "a6000": 10,
+        "a100": 18,
+        "a40": 64,
+        "rtx_pro_6000": 10,
+        "v100": 25,
+        "b200": 19,
+        "rtx3090": 0,
+        "rtx2080": 19,
+        "1g.24gb": 15,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 129
+    },
+    {
+      "t": 1785635231,
+      "f": {
+        "a6000": 49,
+        "a100": 77,
+        "a40": 22,
+        "rtx_pro_6000": 2,
+        "v100": 11,
+        "b200": 8,
+        "rtx3090": 16,
+        "rtx2080": 12,
+        "1g.24gb": 31,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 83
+    },
+    {
+      "t": 1785635831,
+      "f": {
+        "a6000": 60,
+        "a100": 77,
+        "a40": 25,
+        "rtx_pro_6000": 15,
+        "v100": 0,
+        "b200": 31,
+        "rtx3090": 3,
+        "rtx2080": 0,
+        "1g.24gb": 17,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 101
+    },
+    {
+      "t": 1785636431,
+      "f": {
+        "a6000": 10,
+        "a100": 8,
+        "a40": 45,
+        "rtx_pro_6000": 26,
+        "v100": 8,
+        "b200": 2,
+        "rtx3090": 8,
+        "rtx2080": 13,
+        "1g.24gb": 53,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 75
+    },
+    {
+      "t": 1785637031,
+      "f": {
+        "a6000": 29,
+        "a100": 2,
+        "a40": 55,
+        "rtx_pro_6000": 28,
+        "v100": 33,
+        "b200": 11,
+        "rtx3090": 13,
+        "rtx2080": 4,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 131
+    },
+    {
+      "t": 1785637631,
+      "f": {
+        "a6000": 5,
+        "a100": 65,
+        "a40": 52,
+        "rtx_pro_6000": 28,
+        "v100": 28,
+        "b200": 28,
+        "rtx3090": 17,
+        "rtx2080": 11,
+        "1g.24gb": 22,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 38
+    },
+    {
+      "t": 1785638231,
+      "f": {
+        "a6000": 58,
+        "a100": 42,
+        "a40": 0,
+        "rtx_pro_6000": 8,
+        "v100": 30,
+        "b200": 31,
+        "rtx3090": 11,
+        "rtx2080": 19,
+        "1g.24gb": 29,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 121
+    },
+    {
+      "t": 1785638831,
+      "f": {
+        "a6000": 14,
+        "a100": 30,
+        "a40": 56,
+        "rtx_pro_6000": 1,
+        "v100": 29,
+        "b200": 7,
+        "rtx3090": 16,
+        "rtx2080": 3,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 21
+    },
+    {
+      "t": 1785639431,
+      "f": {
+        "a6000": 82,
+        "a100": 51,
+        "a40": 41,
+        "rtx_pro_6000": 9,
+        "v100": 17,
+        "b200": 8,
+        "rtx3090": 13,
+        "rtx2080": 9,
+        "1g.24gb": 33,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 128
+    },
+    {
+      "t": 1785640031,
+      "f": {
+        "a6000": 53,
+        "a100": 83,
+        "a40": 22,
+        "rtx_pro_6000": 30,
+        "v100": 17,
+        "b200": 7,
+        "rtx3090": 12,
+        "rtx2080": 2,
+        "1g.24gb": 15,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 165
+    },
+    {
+      "t": 1785640631,
+      "f": {
+        "a6000": 7,
+        "a100": 15,
+        "a40": 50,
+        "rtx_pro_6000": 3,
+        "v100": 36,
+        "b200": 17,
+        "rtx3090": 14,
+        "rtx2080": 15,
+        "1g.24gb": 60,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 124
+    },
+    {
+      "t": 1785641231,
+      "f": {
+        "a6000": 30,
+        "a100": 38,
+        "a40": 56,
+        "rtx_pro_6000": 31,
+        "v100": 8,
+        "b200": 16,
+        "rtx3090": 9,
+        "rtx2080": 7,
+        "1g.24gb": 7,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 62
+    },
+    {
+      "t": 1785641831,
+      "f": {
+        "a6000": 70,
+        "a100": 50,
+        "a40": 9,
+        "rtx_pro_6000": 45,
+        "v100": 23,
+        "b200": 21,
+        "rtx3090": 3,
+        "rtx2080": 10,
+        "1g.24gb": 21,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 78
+    },
+    {
+      "t": 1785642431,
+      "f": {
+        "a6000": 55,
+        "a100": 6,
+        "a40": 38,
+        "rtx_pro_6000": 30,
+        "v100": 1,
+        "b200": 31,
+        "rtx3090": 19,
+        "rtx2080": 4,
+        "1g.24gb": 69,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 33
+    },
+    {
+      "t": 1785643031,
+      "f": {
+        "a6000": 23,
+        "a100": 4,
+        "a40": 4,
+        "rtx_pro_6000": 47,
+        "v100": 5,
+        "b200": 13,
+        "rtx3090": 3,
+        "rtx2080": 1,
+        "1g.24gb": 2,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 163
+    },
+    {
+      "t": 1785643631,
+      "f": {
+        "a6000": 14,
+        "a100": 82,
+        "a40": 56,
+        "rtx_pro_6000": 13,
+        "v100": 31,
+        "b200": 8,
+        "rtx3090": 3,
+        "rtx2080": 2,
+        "1g.24gb": 31,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 176
+    },
+    {
+      "t": 1785644231,
+      "f": {
+        "a6000": 49,
+        "a100": 78,
+        "a40": 18,
+        "rtx_pro_6000": 38,
+        "v100": 18,
+        "b200": 25,
+        "rtx3090": 1,
+        "rtx2080": 17,
+        "1g.24gb": 61,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 171
+    },
+    {
+      "t": 1785644831,
+      "f": {
+        "a6000": 29,
+        "a100": 27,
+        "a40": 44,
+        "rtx_pro_6000": 25,
+        "v100": 18,
+        "b200": 21,
+        "rtx3090": 13,
+        "rtx2080": 1,
+        "1g.24gb": 23,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 66
+    },
+    {
+      "t": 1785645431,
+      "f": {
+        "a6000": 19,
+        "a100": 81,
+        "a40": 64,
+        "rtx_pro_6000": 27,
+        "v100": 12,
+        "b200": 27,
+        "rtx3090": 0,
+        "rtx2080": 4,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 54
+    },
+    {
+      "t": 1785646031,
+      "f": {
+        "a6000": 31,
+        "a100": 42,
+        "a40": 66,
+        "rtx_pro_6000": 6,
+        "v100": 6,
+        "b200": 5,
+        "rtx3090": 14,
+        "rtx2080": 17,
+        "1g.24gb": 58,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 109
+    },
+    {
+      "t": 1785646631,
+      "f": {
+        "a6000": 31,
+        "a100": 58,
+        "a40": 61,
+        "rtx_pro_6000": 38,
+        "v100": 7,
+        "b200": 25,
+        "rtx3090": 14,
+        "rtx2080": 6,
+        "1g.24gb": 25,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 97
+    },
+    {
+      "t": 1785647231,
+      "f": {
+        "a6000": 22,
+        "a100": 22,
+        "a40": 15,
+        "rtx_pro_6000": 33,
+        "v100": 0,
+        "b200": 7,
+        "rtx3090": 7,
+        "rtx2080": 9,
+        "1g.24gb": 22,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 167
+    },
+    {
+      "t": 1785647831,
+      "f": {
+        "a6000": 6,
+        "a100": 56,
+        "a40": 42,
+        "rtx_pro_6000": 36,
+        "v100": 16,
+        "b200": 11,
+        "rtx3090": 12,
+        "rtx2080": 0,
+        "1g.24gb": 64,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 129
+    },
+    {
+      "t": 1785648431,
+      "f": {
+        "a6000": 4,
+        "a100": 19,
+        "a40": 27,
+        "rtx_pro_6000": 14,
+        "v100": 31,
+        "b200": 9,
+        "rtx3090": 7,
+        "rtx2080": 10,
+        "1g.24gb": 13,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 127
+    },
+    {
+      "t": 1785649031,
+      "f": {
+        "a6000": 31,
+        "a100": 1,
+        "a40": 40,
+        "rtx_pro_6000": 16,
+        "v100": 28,
+        "b200": 17,
+        "rtx3090": 10,
+        "rtx2080": 16,
+        "1g.24gb": 44,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 65
+    },
+    {
+      "t": 1785649631,
+      "f": {
+        "a6000": 78,
+        "a100": 56,
+        "a40": 26,
+        "rtx_pro_6000": 34,
+        "v100": 15,
+        "b200": 16,
+        "rtx3090": 8,
+        "rtx2080": 4,
+        "1g.24gb": 11,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 144
+    },
+    {
+      "t": 1785650231,
+      "f": {
+        "a6000": 51,
+        "a100": 44,
+        "a40": 14,
+        "rtx_pro_6000": 14,
+        "v100": 27,
+        "b200": 31,
+        "rtx3090": 6,
+        "rtx2080": 15,
+        "1g.24gb": 60,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 38
+    },
+    {
+      "t": 1785650831,
+      "f": {
+        "a6000": 4,
+        "a100": 78,
+        "a40": 62,
+        "rtx_pro_6000": 25,
+        "v100": 0,
+        "b200": 3,
+        "rtx3090": 0,
+        "rtx2080": 10,
+        "1g.24gb": 42,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 159
+    },
+    {
+      "t": 1785651431,
+      "f": {
+        "a6000": 67,
+        "a100": 18,
+        "a40": 40,
+        "rtx_pro_6000": 25,
+        "v100": 1,
+        "b200": 27,
+        "rtx3090": 19,
+        "rtx2080": 12,
+        "1g.24gb": 28,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 147
+    },
+    {
+      "t": 1785652031,
+      "f": {
+        "a6000": 84,
+        "a100": 10,
+        "a40": 38,
+        "rtx_pro_6000": 44,
+        "v100": 23,
+        "b200": 12,
+        "rtx3090": 5,
+        "rtx2080": 16,
+        "1g.24gb": 1,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 35
+    },
+    {
+      "t": 1785652631,
+      "f": {
+        "a6000": 91,
+        "a100": 35,
+        "a40": 66,
+        "rtx_pro_6000": 34,
+        "v100": 26,
+        "b200": 27,
+        "rtx3090": 11,
+        "rtx2080": 9,
+        "1g.24gb": 16,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 47
+    },
+    {
+      "t": 1785653231,
+      "f": {
+        "a6000": 82,
+        "a100": 42,
+        "a40": 30,
+        "rtx_pro_6000": 10,
+        "v100": 27,
+        "b200": 13,
+        "rtx3090": 15,
+        "rtx2080": 17,
+        "1g.24gb": 7,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 108
+    },
+    {
+      "t": 1785653831,
+      "f": {
+        "a6000": 24,
+        "a100": 71,
+        "a40": 31,
+        "rtx_pro_6000": 47,
+        "v100": 14,
+        "b200": 30,
+        "rtx3090": 12,
+        "rtx2080": 4,
+        "1g.24gb": 15,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 82
+    },
+    {
+      "t": 1785654431,
+      "f": {
+        "a6000": 68,
+        "a100": 49,
+        "a40": 9,
+        "rtx_pro_6000": 36,
+        "v100": 33,
+        "b200": 12,
+        "rtx3090": 7,
+        "rtx2080": 1,
+        "1g.24gb": 10,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 87
+    },
+    {
+      "t": 1785655031,
+      "f": {
+        "a6000": 89,
+        "a100": 27,
+        "a40": 27,
+        "rtx_pro_6000": 43,
+        "v100": 27,
+        "b200": 20,
+        "rtx3090": 13,
+        "rtx2080": 3,
+        "1g.24gb": 65,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 147
+    },
+    {
+      "t": 1785655631,
+      "f": {
+        "a6000": 20,
+        "a100": 61,
+        "a40": 58,
+        "rtx_pro_6000": 30,
+        "v100": 24,
+        "b200": 31,
+        "rtx3090": 1,
+        "rtx2080": 5,
+        "1g.24gb": 52,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 24
+    },
+    {
+      "t": 1785656231,
+      "f": {
+        "a6000": 57,
+        "a100": 7,
+        "a40": 56,
+        "rtx_pro_6000": 9,
+        "v100": 32,
+        "b200": 23,
+        "rtx3090": 11,
+        "rtx2080": 8,
+        "1g.24gb": 60,
+        "1g.10gb": 0
+      },
+      "u": {
+        "a6000": 60,
+        "a100": 42,
+        "a40": 33,
+        "rtx_pro_6000": 26,
+        "v100": 31,
+        "b200": 17,
+        "rtx3090": 7,
+        "rtx2080": 7,
+        "1g.24gb": 0,
+        "1g.10gb": 56
+      },
+      "q": 26
+    }
+  ],
+  "counts": {
+    "gpu_nodes": 65,
+    "running_jobs": 110,
+    "pending_gpu_jobs": 40
+  },
+  "demo": true
+}

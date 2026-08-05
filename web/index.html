@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="dark light">
+<title>Rivanna · GPU availability</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name" id="clusterName">rivanna</span>
+      <span class="brand__sub">gpu availability</span>
+    </div>
+
+    <div class="topbar__status">
+      <span class="pulse" id="pulse" data-state="loading"></span>
+      <span class="mono" id="freshness">connecting…</span>
+    </div>
+
+    <div class="topbar__actions">
+      <button class="btn btn--icon" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M12.6 3.4l-1.4 1.4M4.8 11.2l-1.4 1.4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+      </button>
+      <button class="btn btn--icon" id="refreshBtn" title="Refresh now" aria-label="Refresh now">
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.7-4M13.5 2v3.5H10" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="btn" id="settingsBtn" aria-expanded="false" aria-controls="settings">settings</button>
+    </div>
+  </div>
+  <div class="topbar__rule"></div>
+</header>
+
+<main class="wrap">
+
+  <!-- ─── disclaimer ───────────────────────────────────────────────
+       Above the fold and above the numbers on purpose. This page reads like
+       an official status board, so the one thing a first-time visitor must
+       not have to go looking for is that it is not one. -->
+  <aside class="disclaimer" role="note">
+    <b>Unofficial. Internal use only.</b>
+    <span>This is a personal tool, not a University of Virginia or Research Computing
+      service, and it does not represent UVA officially. Figures are derived from Slurm
+      and can be stale or wrong. Confirm with <code>sinfo</code> before you rely on them.</span>
+  </aside>
+
+  <!-- ─── hero ─────────────────────────────────────────────────── -->
+  <section class="hero reveal" id="hero" aria-live="polite">
+    <div class="hero__main">
+      <p class="micro">available right now</p>
+      <p class="hero__figure mono" id="heroFigure">—</p>
+      <p class="hero__caption" id="heroCaption">loading cluster state</p>
+    </div>
+    <div class="hero__side" id="heroSide"></div>
+  </section>
+
+  <!-- ─── 01 available now ─────────────────────────────────────── -->
+  <section class="block reveal" id="availableBlock">
+    <div class="block__head">
+      <span class="idx mono">01</span>
+      <h2>Free now</h2>
+      <span class="block__note" id="availableNote"></span>
+    </div>
+    <div class="cards" id="availableCards"></div>
+    <div class="legend legend--block" id="availableLegend" hidden>
+      <span><i class="pip pip--free"></i>free: yours for the asking</span>
+      <span><i class="pip pip--blocked"></i>idle, but the node lacks CPU/RAM headroom</span>
+      <span><i class="pip pip--used"></i>in use</span>
+      <span><i class="pip pip--down"></i>node down or reserved</span>
+      <span class="legend__hint">one square per GPU</span>
+    </div>
+  </section>
+
+  <!-- ─── 02 next up ───────────────────────────────────────────── -->
+  <section class="block reveal" id="queueBlock">
+    <div class="block__head">
+      <span class="idx mono">02</span>
+      <h2>Next up</h2>
+      <span class="block__note">projected release · queue pressure</span>
+    </div>
+    <div class="queue" id="queueList"></div>
+    <div class="legend legend--block" id="queueLegend" hidden>
+      <span><i style="background:var(--warm)"></i>bar fills as the release gets closer (6&#8202;h window)</span>
+      <span><i style="background:var(--down)"></i>red: queued jobs already want over half this fleet</span>
+      <span class="legend__hint">full bar with no time: no running job has a known end</span>
+    </div>
+  </section>
+
+  <!-- ─── 03 nodes ─────────────────────────────────────────────── -->
+  <section class="block reveal" id="nodesBlock">
+    <div class="block__head">
+      <span class="idx mono">03</span>
+      <h2>Nodes</h2>
+      <span class="block__note">
+        <input class="filter mono" id="nodeFilter" placeholder="filter node / type / partition" spellcheck="false">
+      </span>
+    </div>
+    <div class="tablewrap">
+      <table class="grid" id="nodeTable">
+        <thead>
+          <tr>
+            <th data-sort="name">node</th>
+            <th data-sort="type">gpu</th>
+            <th data-sort="free" class="num">free</th>
+            <th class="bars">gpu</th>
+            <th data-sort="cpu" class="num">cpu</th>
+            <th class="bars">cpu</th>
+            <th data-sort="mem" class="num">mem</th>
+            <th class="bars">mem</th>
+            <th data-sort="state">state</th>
+            <th data-sort="free_at">frees</th>
+          </tr>
+        </thead>
+        <tbody id="nodeBody"></tbody>
+      </table>
+    </div>
+    <p class="tablenote mono" id="nodeNote"></p>
+  </section>
+
+  <footer class="foot">
+    <span class="mono" id="footMeta"></span>
+    <span class="mono foot__right" id="footSource"></span>
+  </footer>
+</main>
+
+<!-- ─── settings drawer ────────────────────────────────────────── -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="settings" hidden aria-label="Settings">
+  <div class="drawer__head">
+    <h2>Settings</h2>
+    <button class="btn btn--icon" id="closeSettings" aria-label="Close settings">
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="drawer__body">
+    <section class="set">
+      <p class="micro">partitions</p>
+      <p class="set__hint">Only the partitions you enable count toward availability. Ones marked
+        <code>×</code> are restricted: switching one on only helps if you already have an
+        allocation on it. The per-card routing partitions are not listed: you never submit to
+        them directly, and their nodes are already counted under <code>gpu</code>.</p>
+      <div class="toggles" id="partitionToggles"></div>
+      <p class="set__hint" id="partitionNote"></p>
+    </section>
+
+    <section class="set">
+      <p class="micro">gpu types</p>
+      <p class="set__hint">Switch off any type you would never ask for: a B200 that burns
+        your allocation in days, a V100 too old for your stack. A type switched off here
+        stops counting toward availability, picks and the node table.</p>
+      <div class="toggles" id="gpuToggles"></div>
+      <p class="set__hint" id="gpuFilterNote"></p>
+    </section>
+
+    <section class="set">
+      <p class="micro">headroom</p>
+      <p class="set__hint">A GPU only counts as free if its node can still give you this much
+        alongside it. The collector publishes its counts at the defaults below; change either
+        number and this page recomputes availability from the per-node CPU and RAM figures in
+        the same snapshot.</p>
+      <label class="field">
+        <span>CPUs per GPU</span>
+        <input class="mono" type="number" id="optCpuPerGpu" min="0" max="64" step="1">
+      </label>
+      <label class="field">
+        <span>GB RAM per GPU</span>
+        <input class="mono" type="number" id="optMemPerGpu" min="0" max="512" step="8">
+      </label>
+      <p class="set__hint" id="headroomNote"></p>
+    </section>
+
+    <section class="set">
+      <p class="micro">filters</p>
+      <label class="switch"><input type="checkbox" id="optUnhealthy"><span></span>Show drained / down nodes</label>
+      <label class="switch"><input type="checkbox" id="optIdleOnly"><span></span>Nodes with free GPUs only</label>
+      <label class="field">
+        <span>Auto-refresh (s)</span>
+        <input class="mono" type="number" id="optRefresh" min="0" max="3600" step="15">
+      </label>
+      <p class="set__hint">The snapshot itself is regenerated every 10 minutes, so refreshing
+        faster than that only re-reads the same file.</p>
+    </section>
+
+    <section class="set">
+      <p class="micro">what this page shows</p>
+      <p class="set__hint">Aggregate GPU availability only. Node names are keyed digests, not
+        hostnames, stable between refreshes so the table does not reshuffle, but not
+        reversible. There are no usernames, accounts, job ids, reservation names, SU balances
+        or storage quotas in the underlying data: the collector never puts them in the file.</p>
+      <p class="set__hint">Everything here is derived from the fleet inventory UVA already
+        publishes on <code>rc.virginia.edu</code> plus a live count. It is not an official
+        Research Computing service.</p>
+    </section>
+
+    <div class="drawer__foot">
+      <button class="btn btn--ghost" id="resetBtn">reset to defaults</button>
+    </div>
+  </div>
+</aside>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
