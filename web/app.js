@@ -267,7 +267,9 @@ function derive() {
         grantable: g.grantable, blocked: g.blocked,
         cpu_free: node.cpu_free, cpu_total: node.cpu_total,
         mem_free_mb: node.mem_free_mb, mem_total_mb: node.mem_total_mb,
-        free_at: g.free > 0 ? 0 : node.free_at, free_at_n: node.free_at_n || 0,
+        // Preserve the next running-job release even on a partially idle node.
+        // The table separately uses r.free to show and sort "now".
+        free_at: node.free_at, free_at_n: node.free_at_n || 0,
       });
     }
   }
@@ -384,7 +386,8 @@ const SOON_S = 600;         // "I can have it now" in practice: a 10-minute wait
  *  this second, or freeing soon enough that queueing is not really waiting. */
 function obtainable(g) {
   if (g.grantable > 0) return g.grantable;
-  if (g.next && g.next[0] - now() <= SOON_S) return g.next[1];
+  const wait = g.next ? g.next[0] - now() : null;
+  if (wait != null && wait >= 0 && wait <= SOON_S) return g.next[1];
   return 0;
 }
 
@@ -411,7 +414,10 @@ const tfLabel = (g) => (g.perf ? `perf ${fmtNum(g.perf)} (V100=100)` : 'unknown 
 function picks(d) {
   const pool = d.groups.filter((g) => obtainable(g) > 0);
   const whole = pool.filter((g) => !g.info.mig);
-  if (!pool.length) return [];
+  const priced = whole.filter((g) => g.su != null);
+  const idle = whole.filter((g) => g.grantable > 0);
+  // Match the README: inventory in scope, independent of the ten-minute window.
+  const hardware = d.groups.filter((g) => !g.info.mig && g.perf != null);
 
   const orders = [
     { key: 'best', label: 'best pick', from: pool,
@@ -420,27 +426,26 @@ function picks(d) {
     // Whole cards only below. MIG bills at 0 SU so it wins "cheapest" every
     // single time and tells you nothing, and a slice is never the answer to
     // "what is the biggest chip here".
-    { key: 'cheap', label: 'cheapest', from: whole,
+    { key: 'cheap', label: 'cheapest', from: priced,
       rank: (a, b) => (a.su ?? 1e9) - (b.su ?? 1e9) || rentScore(b) - rentScore(a),
       why: (g) => `${g.su ? `${fmtNum(g.su, 2)} SU per GPU-hr` : 'no SU charge'} · ${availPhrase(g)}` },
     // "fastest" as in fastest to actually be running, not fastest silicon.
-    { key: 'soonest', label: 'fastest to get', from: whole,
+    { key: 'soonest', label: 'fastest to get', from: idle,
       rank: (a, b) => b.grantable - a.grantable || rentScore(b) - rentScore(a),
       why: (g) => `${g.grantable} idle right now: least likely to be raced for` },
-    { key: 'power', label: 'most powerful', from: whole,
+    { key: 'power', label: 'most powerful', from: hardware,
       rank: (a, b) => (b.perf ?? -1) - (a.perf ?? -1),
       why: (g) => `${tfLabel(g)} · ${g.info.mem_gb ?? '?'} GB · ${suLabel(g)}` },
   ];
 
-  const taken = new Set();
+  // An absolute label must retain its winner even if another label picked it.
   const out = [];
   for (const o of orders) {
     if (!o.from.length) continue;
-    const sorted = [...o.from].sort(o.rank);
-    const g = sorted.find((x) => !taken.has(x.type)) || sorted[0];
-    if (!g) continue;
-    taken.add(g.type);
-    out.push({ ...o, g });
+    const [g] = [...o.from].sort(o.rank);
+    const shared = out.find((p) => p.g === g);
+    if (shared) shared.labels.push(o.label);
+    else out.push({ ...o, g, labels: [o.label] });
   }
   return out;
 }
@@ -449,7 +454,8 @@ function picks(d) {
 function availPhrase(g) {
   if (g.grantable > 0) return `${g.grantable} free now`;
   const wait = g.next ? g.next[0] - now() : null;
-  return wait != null ? `${g.next[1]} free in ${fmtDur(wait)}` : 'none free';
+  if (wait == null) return 'none free';
+  return wait < 0 ? 'release estimate passed' : `${g.next[1]} due in ${fmtDur(wait)}`;
 }
 
 function heroChip(cls, value, label) {
@@ -466,14 +472,14 @@ function renderHero(d) {
   const cap = $('#heroCaption');
   const side = $('#heroSide');
 
-  const three = (d.totalGrantable > 0 || d.totalGrantableMig > 0) ? picks(d) : [];
+  const recommendations = picks(d);
 
   if (d.totalGrantable > 0) {
     fig.className = 'hero__figure mono';
     fig.innerHTML = `${d.totalGrantable}<span class="unit">gpus free</span>`;
-    const best = three[0];
+    const best = recommendations.find((p) => p.key === 'best');
     cap.innerHTML = best
-      ? `Ask for <b>${esc(best.g.info.label)}</b>: ${best.g.grantable} free at ` +
+      ? `Ask for <b>${esc(best.g.info.label)}</b>: ${esc(availPhrase(best.g))} at ` +
         `${esc(suLabel(best.g))}, ${esc(tfLabel(best.g))}. Ranked by what you can actually ` +
         `get within ten minutes: availability, then SU cost, then whether it is fast enough.`
       : 'Whole GPUs are free right now.';
@@ -499,16 +505,19 @@ function renderHero(d) {
   }
   if (d.hiddenByFilter) chips.push(heroChip('', d.hiddenByFilter, ' free but filtered out'));
 
-  const pickRows = three.map((p, i) => {
+  const pickRows = recommendations.map((p) => {
     const g = p.g;
+    const why = p.labels.length > 1
+      ? `${suLabel(g)} · ${tfLabel(g)} · ${g.info.mem_gb ?? '?'} GB`
+      : p.why(g);
     const best = g.nodeRows.filter((n) => n.grantable > 0)
       .sort((a, b) => b.grantable - a.grantable || b.cpu_free - a.cpu_free)[0];
-    return `<div class="pick ${i === 0 ? 'pick--lead' : ''}">
-      <div class="pick__rank micro">${esc(p.label)}</div>
+    return `<div class="pick ${p.key === 'best' ? 'pick--lead' : ''}">
+      <div class="pick__rank micro">${p.labels.map(esc).join('<br>')}</div>
       <div class="pick__body">
         <div class="pick__name">${esc(g.info.label)}
           <span class="pick__free mono">${esc(availPhrase(g))}</span></div>
-        <div class="pick__why mono">${esc(p.why(g))}${
+        <div class="pick__why mono">${esc(why)}${
           best ? ` · ${esc(best.node)} has ${best.cpu_free} cpu / ${fmtGB(best.mem_free_mb)} GB spare` : ''}</div>
         ${g.info.mig ? '<div class="pick__warn mono">a fixed slice: slices cannot be merged</div>' : ''}
         ${g.info.note ? `<div class="pick__warn mono">${esc(g.info.note)}</div>` : ''}
